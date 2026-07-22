@@ -1,0 +1,112 @@
+{
+  "description": "Basal Metabolic Rate (BMR) and Total Daily Energy Expenditure (TDEE) calculation formulas and reference data.",
+  "primary_formula": {
+    "name": "Mifflin-St Jeor Equation",
+    "description": "Most accurate formula for general population. Recommended by the Academy of Nutrition and Dietetics.",
+    "year": 1990,
+    "accuracy": "±10% for most adults",
+    "formulas": {
+      "male": {
+        "equation": "BMR = (10 × weight_kg) + (6.25 × height_cm) - (5 × age) + 5",
+        "example": {
+          "weight_kg": 70,
+          "height_cm": 175,
+          "age": 25,
+          "calculation": "(10 × 70) + (6.25 × 175) - (5 × 25) + 5 = 700 + 1093.75 - 125 + 5 = 1674 kcal"
+        }
+      },
+      "female": {
+        "equation": "BMR = (10 × weight_kg) + (6.25 × height_cm) - (5 × age) - 161",
+        "example": {
+          "weight_kg": 60,
+          "height_cm": 160,
+          "age": 30,
+          "calculation": "(10 × 60) + (6.25 × 160) - (5 × 30) - 161 = 600 + 1000 - 150 - 161 = 1289 kcal"
+        }
+      }
+    }
+  },
+  "alternative_formulas": {
+    "harris_benedict": {
+      "name": "Harris-Benedict Equation (Revised 1984)",
+      "description": "Older formula, slightly less accurate but still widely used",
+      "formulas": {
+        "male": "BMR = 88.362 + (13.397 × weight_kg) + (4.799 × height_cm) - (5.677 × age)",
+        "female": "BMR = 447.593 + (9.247 × weight_kg) + (3.098 × height_cm) - (4.330 × age)"
+      }
+    },
+    "katch_mcardle": {
+      "name": "Katch-McArdle Formula",
+      "description": "Most accurate if body fat percentage is known. Uses lean body mass.",
+      "equation": "BMR = 370 + (21.6 × lean_body_mass_kg)",
+      "lean_body_mass_calculation": "LBM = weight_kg × (1 - body_fat_percentage / 100)",
+      "example": {
+        "weight_kg": 70,
+        "body_fat_percentage": 20,
+        "lbm": "70 × (1 - 0.20) = 56 kg",
+        "bmr": "370 + (21.6 × 56) = 1580 kcal"
+      }
+    }
+  },
+  "bmr_reference_tables": {
+    "male": {
+      "age_18_29": {
+        "50_kg": 1450,
+        "60_kg": 1550,
+        "70_kg": 1650,
+        "80_kg": 1750,
+        "90_kg": 1850,
+        "100_kg": 1950
+      },
+      "age_30_49": {
+        "50_kg": 1400,
+        "60_kg": 1500,
+        "70_kg": 1600,
+        "80_kg": 1700,
+        "90_kg": 1800,
+        "100_kg": 1900
+      },
+      "age_50_plus": {
+        "50_kg": 1350,
+        "60_kg": 1450,
+        "70_kg": 1550,
+        "80_kg": 1650,
+        "90_kg": 1750,
+        "100_kg": 1850
+      }
+    },
+    "female": {
+      "age_18_29": {
+        "45_kg": 1200,
+        "50_kg": 1250,
+        "55_kg": 1300,
+        "60_kg": 1350,
+        "70_kg": 1450,
+        "80_kg": 1550
+      },
+      "age_30_49": {
+        "45_kg": 1150,
+        "50_kg": 1200,
+        "55_kg": 1250,
+        "60_kg": 1300,
+        "70_kg": 1400,
+        "80_kg": 1500
+      },
+      "age_50_plus": {
+        "45_kg": 1100,
+        "50_kg": 1150,
+        "55_kg": 1200,
+        "60_kg": 1250,
+        "70_kg": 1350,
+        "80_kg": 1450
+      }
+    }
+  },
+  "notes": [
+    "BMR is the calories your body burns at complete rest",
+    "BMR decreases with age (approximately 2% per decade after 20)",
+    "BMR increases with muscle mass",
+    "These are estimates — actual BMR varies by ±10-15%",
+    "Use Mifflin-St Jeor as default in the app"
+  ]
+}

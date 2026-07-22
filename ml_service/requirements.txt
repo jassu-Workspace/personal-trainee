@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+polars
+pyarrow
+scikit-learn
+sentence-transformers
+supabase
+python-dotenv

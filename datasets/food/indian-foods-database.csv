@@ -1,0 +1,151 @@
+id,english_name,category,base_serving_unit,serving_size_g,calories,protein_g,carbs_g,fat_g,fiber_g,is_vegetarian,region
+food_001,Poha,breakfast,plate,150,270,4.5,45,8,2,true,west_india
+food_002,Upma,breakfast,plate,150,230,5,35,7,2.5,true,south_india
+food_003,Idli,breakfast,piece,50,60,2,12,0.5,0.8,true,south_india
+food_004,Dosa (Plain),breakfast,piece,100,165,4,25,5,1,true,south_india
+food_005,Masala Dosa,breakfast,piece,150,280,6,35,12,2,true,south_india
+food_006,Medu Vada,breakfast,piece,50,150,4,15,9,1.5,true,south_india
+food_007,Chapati,main,piece,40,120,3.3,18,3.5,2.7,true,pan_india
+food_008,Plain Rice (Cooked),main,cup,150,206,4.3,45,0.4,0.6,true,pan_india
+food_009,Jeera Rice,main,cup,150,220,4.5,45,3,1,true,pan_india
+food_010,Pulao,main,cup,180,280,6,45,8,2,true,pan_india
+food_011,Biryani (Chicken),main,plate,300,520,25,55,20,3,false,pan_india
+food_012,Biryani (Veg),main,plate,300,380,8,55,12,4,true,pan_india
+food_013,Butter Chicken,main,cup,200,350,25,12,24,2,false,north_india
+food_014,Chicken Curry,main,cup,200,260,25,8,15,2,false,pan_india
+food_015,Chicken Tikka,main,plate,150,290,30,5,16,1,false,north_india
+food_016,Tandoori Chicken,main,quarter,200,300,35,2,17,0,false,north_india
+food_017,Dal Tadka,main,cup,150,140,8,18,5,4,true,pan_india
+food_018,Dal Makhani,main,cup,200,220,10,20,12,5,true,north_india
+food_019,Sambar,main,cup,150,100,5,15,3,4,true,south_india
+food_020,Rasam,main,cup,150,50,2,8,1.5,1,true,south_india
+food_021,Palak Paneer,main,cup,200,200,10,12,14,4,true,north_india
+food_022,Paneer Butter Masala,main,cup,200,350,15,12,28,2,true,north_india
+food_023,Paneer Tikka,main,plate,150,280,18,8,20,2,true,north_india
+food_024,Aloo Gobi,main,cup,150,120,3,18,5,4,true,north_india
+food_025,Mixed Vegetable Sabzi,main,cup,150,90,3,12,4,3.5,true,pan_india
+food_026,Baingan Bharta,main,cup,150,110,3,14,5,5,true,north_india
+food_027,Bhindi Masala,main,cup,150,80,3,10,3,4,true,pan_india
+food_028,Chole (Chickpea Curry),main,cup,200,220,10,30,8,7,true,north_india
+food_029,Rajma (Kidney Bean Curry),main,cup,200,210,11,32,6,8,true,north_india
+food_030,Fish Curry,main,cup,200,220,22,8,12,1,false,pan_india
+food_031,Fish Fry,main,piece,100,250,20,8,15,0.5,false,pan_india
+food_032,Egg Curry,main,cup,200,220,14,8,15,1,false,pan_india
+food_033,Egg (Boiled),snack,piece,50,78,6.3,0.6,5.3,0,false,pan_india
+food_034,Egg (Fried),snack,piece,60,110,7,1,9,0,false,pan_india
+food_035,Omelette,breakfast,piece,100,150,11,2,11,0,false,pan_india
+food_036,Paratha (Plain),breakfast,piece,60,200,4,30,8,2,true,north_india
+food_037,Aloo Paratha,breakfast,piece,80,280,5,40,12,3,true,north_india
+food_038,Gobi Paratha,breakfast,piece,80,260,5,38,10,4,true,north_india
+food_039,Methi Paratha,breakfast,piece,80,250,6,36,9,5,true,north_india
+food_040,Puri,breakfast,piece,30,100,2,12,5,0.5,true,north_india
+food_041,Naan,bread,piece,80,220,6,38,6,1.5,true,north_india
+food_042,Roti (Tandoori),main,piece,45,130,3.5,20,4,2,true,north_india
+food_043,Curd (Plain),side,cup,100,98,3.5,4.5,5,0,true,pan_india
+food_044,Raita,side,cup,100,60,4,6,2,0.5,true,pan_india
+food_045,Papad,side,piece,10,35,1,6,0.5,0.2,true,pan_india
+food_046,Pickle (Mango),side,teaspoon,15,30,0.2,5,1,0.3,true,pan_india
+food_047,Salad (Mixed),side,cup,100,30,2,5,0.5,2,true,pan_india
+food_048,Buttermilk,beverage,glass,200,40,3,5,1,0,true,pan_india
+food_049,Lassi (Sweet),beverage,glass,250,180,6,20,8,0,true,north_india
+food_050,Lassi (Salted),beverage,glass,200,80,5,8,3,0,true,north_india
+food_051,Masala Chai,beverage,cup,150,60,2,8,2,0,true,pan_india
+food_052,Filter Coffee,beverage,cup,120,80,2,10,3,0,true,south_india
+food_053,Green Tea,beverage,cup,250,2,0,0.5,0,0,true,pan_india
+food_054,Fresh Juice (Orange),beverage,glass,250,110,2,26,0.5,0.5,true,pan_india
+food_055,Milk (Full Fat),beverage,glass,250,150,8,12,8,0,false,pan_india
+food_056,Milk (Toned),beverage,glass,250,100,7,10,3,0,false,pan_india
+food_057,Sugarcane Juice,beverage,glass,250,100,0.5,25,0,0,true,pan_india
+food_058,Coconut Water,beverage,glass,250,45,2,9,0.5,2.5,true,pan_india
+food_059,Samosa,snack,piece,60,200,3,20,12,1.5,true,pan_india
+food_060,Kachori,snack,piece,50,180,3,18,11,1,true,north_india
+food_061,Pakora (Onion),snack,piece,40,120,2,10,8,1,true,pan_india
+food_062,Vada Pav,snack,piece,120,300,8,35,15,2,true,west_india
+food_063,Pav Bhaji,snack,plate,250,350,8,40,18,5,true,west_india
+food_064,Bhel Puri,snack,plate,150,180,4,30,5,3,true,west_india
+food_065,Sev Puri,snack,plate,120,200,4,25,9,2,true,west_india
+food_066,Dahi Puri,snack,plate,150,220,5,28,10,2,true,west_india
+food_067,Pani Puri,snack,plate,100,120,2,20,3,1.5,true,pan_india
+food_068,Chole Bhature,main,plate,250,450,12,50,22,6,true,north_india
+food_069,Kulcha,main,piece,80,200,5,35,5,1.5,true,north_india
+food_070,Chana Masala,main,cup,200,210,10,30,7,7,true,north_india
+food_071,Malai Kofta,main,cup,200,300,8,20,22,3,true,north_india
+food_072,Kadai Paneer,main,cup,200,280,12,10,22,2,true,north_india
+food_073,Mushroom Masala,main,cup,150,120,4,10,7,2,true,pan_india
+food_074,Egg Bhurji,main,plate,150,220,14,4,16,0.5,false,pan_india
+food_075,Scrambled Eggs,main,plate,120,180,12,2,14,0,false,pan_india
+food_076,Bread Butter,snack,slice,40,150,3,18,7,1,true,pan_india
+food_077,Bread Jam,snack,slice,40,140,2,24,4,0.5,true,pan_india
+food_078,Sandwich (Veg),snack,piece,120,250,7,30,12,2,true,pan_india
+food_079,Grilled Sandwich,snack,piece,150,300,10,35,14,2.5,true,pan_india
+food_080,Burger (Veg),snack,piece,150,350,10,40,16,3,true,pan_india
+food_081,Burger (Chicken),snack,piece,180,420,22,38,20,2,false,pan_india
+food_082,Pizza (Veg),snack,slice,100,260,10,33,10,2,true,pan_india
+food_083,Pizza (Chicken),snack,slice,120,300,15,32,13,1.5,false,pan_india
+food_084,French Fries,snack,plate,150,320,4,40,16,3.5,true,pan_india
+food_085,Masala Fries,snack,plate,150,350,4,42,18,3,true,pan_india
+food_086,Maggi (Instant Noodles),snack,pack,70,320,7,45,13,1,true,pan_india
+food_087,Hakka Noodles,main,plate,200,280,5,40,12,2,true,pan_india
+food_088,Fried Rice (Veg),main,plate,250,300,5,45,12,2,true,pan_india
+food_089,Fried Rice (Chicken),main,plate,250,380,18,45,16,2,false,pan_india
+food_090,Bisibelebath,main,plate,250,320,8,50,10,4,true,south_india
+food_091,Pongal,main,plate,200,280,6,45,8,2,true,south_india
+food_092,Khichdi,main,plate,200,220,6,38,5,3,true,pan_india
+food_093,Upma Rava,breakfast,plate,150,220,5,34,7,2,true,south_india
+food_094,Appam,breakfast,piece,60,120,2,20,3,0.5,true,south_india
+food_095,Stew (Vegetable),main,cup,150,100,3,12,5,2,true,south_india
+food_096,Stew (Chicken),main,cup,200,200,18,8,11,1.5,false,south_india
+food_097,Avial,side,cup,150,120,3,10,7,4,true,south_india
+food_098,Kootu,side,cup,150,110,4,15,4,3,true,south_india
+food_099,Poriyal,side,cup,100,90,3,10,4,2.5,true,south_india
+food_100,Payasam,dessert,cup,150,250,5,35,10,1,true,south_india
+food_101,Gulab Jamun,dessert,piece,50,150,2,25,6,0,true,north_india
+food_102,Rasgulla,dessert,piece,40,120,2,28,0.5,0,true,east_india
+food_103,Rasmalai,dessert,piece,80,180,6,20,8,0,true,east_india
+food_104,Jalebi,dessert,piece,30,100,1,20,3,0,true,north_india
+food_105,Kaju Katli,dessert,piece,30,140,3,15,8,0.5,true,north_india
+food_106,Barfi (Milk),dessert,piece,40,150,3,18,8,0,true,north_india
+food_107,Halwa (Gajar),dessert,cup,100,250,4,30,12,2,true,north_india
+food_108,Halwa (Suji),dessert,cup,100,200,3,25,10,1,true,north_india
+food_109,Shrikhand,dessert,cup,100,220,6,30,8,0,true,west_india
+food_110,Kulfi,dessert,piece,80,180,4,20,9,0,true,north_india
+food_111,Ice Cream (Vanilla),dessert,scoop,60,140,2.5,17,7,0,false,pan_india
+food_112,Chocolate (Milk),snack,bar,50,270,4,30,15,1,false,pan_india
+food_113,Mixed Nuts,snack,handful,30,180,5,6,16,2.5,true,pan_india
+food_114,Almonds,snack,handful,30,170,6,6,15,3.5,true,pan_india
+food_115,Cashews,snack,handful,30,160,5,9,12,1,true,pan_india
+food_116,Peanuts (Roasted),snack,handful,30,170,7,5,14,2.5,true,pan_india
+food_117,Chana (Roasted),snack,handful,30,120,7,18,3,5,true,pan_india
+food_118,Protein Bar,snack,bar,60,220,20,25,7,3,false,pan_india
+food_119,Whey Protein Shake,beverage,scoop,30,120,24,3,1.5,0,false,pan_india
+food_120,Oats (Cooked),breakfast,cup,200,150,6,27,3,4,true,pan_india
+food_121,Granola,breakfast,cup,60,270,6,40,10,4,true,pan_india
+food_122,Cornflakes,breakfast,cup,30,110,2,24,0.5,1,true,pan_india
+food_123,Muesli,breakfast,cup,60,220,6,38,6,4,true,pan_india
+food_124,Toast (Brown Bread),breakfast,slice,30,80,3,15,1,1.5,true,pan_india
+food_125,Peanut Butter,snack,tablespoon,16,95,4,3,8,1,true,pan_india
+food_126,Honey,snack,teaspoon,7,21,0,5.7,0,0,false,pan_india
+food_127,Cheese (Cheddar),snack,cube,20,80,5,0.5,6.5,0,false,pan_india
+food_128,Cottage Cheese (Paneer),snack,cube,50,120,10,2,8,0,true,pan_india
+food_129,Tofu,snack,cube,50,70,8,2,4,0.5,true,pan_india
+food_130,Soya Chunks (Cooked),main,cup,100,150,15,8,7,3,true,pan_india
+food_131,Sprouts (Moong),snack,cup,100,30,3,6,0.5,2,true,pan_india
+food_132,Boiled Chana,snack,cup,100,120,7,20,2,6,true,pan_india
+food_133,Boiled Egg Whites,snack,piece,33,17,3.6,0.2,0,0,false,pan_india
+food_134,Chicken Breast (Grilled),main,breast,150,250,40,0,8,0,false,pan_india
+food_135,Chicken Thigh (Cooked),main,thigh,120,280,25,0,18,0,false,pan_india
+food_136,Mutton Curry,main,cup,200,320,25,8,22,1,false,pan_india
+food_137,Prawns (Cooked),main,cup,100,120,20,1,4,0,false,pan_india
+food_138,Salmon (Cooked),main,fillet,150,280,30,0,17,0,false,pan_india
+food_139,Tuna (Canned),main,can,100,120,26,0,1,0,false,pan_india
+food_140,Kebab (Chicken),snack,piece,60,150,12,3,10,0.5,false,pan_india
+food_141,Seekh Kebab,main,stick,80,180,15,2,12,0.5,false,north_india
+food_142,Tikka (Paneer),snack,piece,60,160,8,4,12,1,true,north_india
+food_143,Momos (Veg),snack,piece,40,60,1.5,10,1.5,0.5,true,east_india
+food_144,Momos (Chicken),snack,piece,40,80,5,10,3,0.5,false,east_india
+food_145,Spring Roll,snack,piece,60,120,2,15,6,1,true,pan_india
+food_146,Manchurian (Veg),main,cup,150,200,5,20,10,2,true,pan_india
+food_147,Manchurian (Chicken),main,cup,150,280,18,15,16,1,false,pan_india
+food_148,Sweet Lassi,beverage,glass,250,220,7,30,8,0,true,north_india
+food_149,Mango Lassi,beverage,glass,250,250,6,35,10,1,true,north_india
+food_150,Masala Chaas,beverage,glass,200,50,3,5,1.5,0,true,pan_india

@@ -1,0 +1,88 @@
+{
+  "description": "Activity level multipliers used to calculate TDEE from BMR. TDEE = BMR × activity_multiplier",
+  "source": "Mifflin-St Jeor equation standard multipliers",
+  "activity_levels": [
+    {
+      "id": "sedentary",
+      "name": "Sedentary",
+      "multiplier": 1.2,
+      "description": "Little or no exercise, desk job",
+      "examples": ["Office worker", "Driver", "Mostly sitting all day"],
+      "weekly_exercise": "0 sessions"
+    },
+    {
+      "id": "light",
+      "name": "Lightly Active",
+      "multiplier": 1.375,
+      "description": "Light exercise 1-3 days per week",
+      "examples": ["Walking", "Yoga 1-2x/week", "Light cycling"],
+      "weekly_exercise": "1-3 sessions of 30-45 min"
+    },
+    {
+      "id": "moderate",
+      "name": "Moderately Active",
+      "multiplier": 1.55,
+      "description": "Moderate exercise 3-5 days per week",
+      "examples": ["Gym 3-4x/week", "Running 3x/week", "Sports 3-4x/week"],
+      "weekly_exercise": "3-4 sessions of 45-60 min"
+    },
+    {
+      "id": "active",
+      "name": "Active",
+      "multiplier": 1.725,
+      "description": "Hard exercise 6-7 days per week",
+      "examples": ["Daily gym", "Runner training", "Competitive sports"],
+      "weekly_exercise": "5-6 sessions of 60+ min"
+    },
+    {
+      "id": "very_active",
+      "name": "Very Active",
+      "multiplier": 1.9,
+      "description": "Very hard exercise daily, physical job",
+      "examples": ["Athlete in training", "Construction worker + gym", "Double training sessions"],
+      "weekly_exercise": "Daily intense exercise or physical labor"
+    }
+  ],
+  "calculation_examples": [
+    {
+      "profile": "25-year-old male, 70kg, 175cm",
+      "bmr": 1674,
+      "sedentary_tdee": "1674 × 1.2 = 2,009 kcal",
+      "moderate_tdee": "1674 × 1.55 = 2,595 kcal",
+      "very_active_tdee": "1674 × 1.9 = 3,181 kcal"
+    }
+  ],
+  "goal_adjustments": {
+    "lose_fat": {
+      "description": "Create calorie deficit for fat loss",
+      "adjustment": -500,
+      "description_long": "Subtract 500 kcal from TDEE for ~0.5kg fat loss per week"
+    },
+    "build_muscle": {
+      "description": "Create calorie surplus for muscle gain",
+      "adjustment": 300,
+      "description_long": "Add 300 kcal to TDEE for lean muscle gain"
+    },
+    "stay_healthy": {
+      "description": "Maintain current weight",
+      "adjustment": 0,
+      "description_long": "Eat at TDEE for weight maintenance"
+    }
+  },
+  "full_calculation_example": {
+    "profile": {
+      "gender": "male",
+      "age": 25,
+      "weight_kg": 70,
+      "height_cm": 175,
+      "activity_level": "moderate",
+      "goal": "build_muscle"
+    },
+    "steps": [
+      "BMR = (10 × 70) + (6.25 × 175) - (5 × 25) + 5 = 1,674 kcal",
+      "TDEE = 1,674 × 1.55 = 2,595 kcal",
+      "Target = 2,595 + 300 (muscle building surplus) = 2,895 kcal"
+    ],
+    "result": "Daily calorie target: 2,895 kcal"
+  }
+}

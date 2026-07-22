@@ -1,0 +1,191 @@
+{
+  "description": "Static workout plans for the Free tier. Pro tier generates personalized plans based on user profile.",
+  "plans": {
+    "free_beginner_bodyweight": {
+      "id": "free_beginner_bodyweight",
+      "name": "Beginner Bodyweight",
+      "description": "4-week progressive bodyweight program. No equipment needed. Perfect for beginners.",
+      "tier": "FREE",
+      "weeks": 4,
+      "days_per_week": 3,
+      "difficulty": "beginner",
+      "equipment_needed": "none",
+      "weeks_detail": {
+        "week_1": {
+          "focus": "Foundation Building",
+          "days": [
+            {
+              "day": 1,
+              "name": "Full Body A",
+              "exercises": [
+                { "id": "ex_001", "name": "Push-ups", "sets": 3, "reps": "8-10", "rest_seconds": 60 },
+                { "id": "ex_002", "name": "Bodyweight Squats", "sets": 3, "reps": "12", "rest_seconds": 60 },
+                { "id": "ex_003", "name": "Plank", "sets": 3, "reps": "20 seconds", "rest_seconds": 45 },
+                { "id": "ex_004", "name": "Lunges", "sets": 3, "reps": "8 each leg", "rest_seconds": 60 },
+                { "id": "ex_009", "name": "Glute Bridges", "sets": 3, "reps": "12", "rest_seconds": 45 }
+              ]
+            },
+            {
+              "day": 2,
+              "name": "Full Body B",
+              "exercises": [
+                { "id": "ex_020", "name": "Incline Push-ups", "sets": 3, "reps": "10", "rest_seconds": 60 },
+                { "id": "ex_023", "name": "Single Leg Glute Bridges", "sets": 3, "reps": "10 each", "rest_seconds": 45 },
+                { "id": "ex_015", "name": "Side Plank", "sets": 3, "reps": "15 seconds each", "rest_seconds": 45 },
+                { "id": "ex_005", "name": "Mountain Climbers", "sets": 3, "reps": "20 total", "rest_seconds": 60 },
+                { "id": "ex_010", "name": "Bicycle Crunches", "sets": 3, "reps": "12 each side", "rest_seconds": 45 }
+              ]
+            },
+            {
+              "day": 3,
+              "name": "Full Body C",
+              "exercises": [
+                { "id": "ex_003", "name": "Plank", "sets": 3, "reps": "25 seconds", "rest_seconds": 45 },
+                { "id": "ex_002", "name": "Bodyweight Squats", "sets": 3, "reps": "15", "rest_seconds": 60 },
+                { "id": "ex_001", "name": "Push-ups", "sets": 3, "reps": "8-10", "rest_seconds": 60 },
+                { "id": "ex_061", "name": "Calf Raises", "sets": 3, "reps": "15", "rest_seconds": 45 },
+                { "id": "ex_021", "name": "Reverse Crunches", "sets": 3, "reps": "12", "rest_seconds": 45 }
+              ]
+            }
+          ]
+        },
+        "week_2": {
+          "focus": "Building Endurance",
+          "days": [
+            {
+              "day": 1,
+              "name": "Full Body A",
+              "exercises": [
+                { "id": "ex_001", "name": "Push-ups", "sets": 3, "reps": "10-12", "rest_seconds": 60 },
+                { "id": "ex_002", "name": "Bodyweight Squats", "sets": 3, "reps": "15", "rest_seconds": 60 },
+                { "id": "ex_003", "name": "Plank", "sets": 3, "reps": "30 seconds", "rest_seconds": 45 },
+                { "id": "ex_004", "name": "Lunges", "sets": 3, "reps": "10 each leg", "rest_seconds": 60 },
+                { "id": "ex_009", "name": "Glute Bridges", "sets": 3, "reps": "15", "rest_seconds": 45 }
+              ]
+            },
+            {
+              "day": 2,
+              "name": "Full Body B",
+              "exercises": [
+                { "id": "ex_001", "name": "Push-ups", "sets": 3, "reps": "8-10", "rest_seconds": 60 },
+                { "id": "ex_083", "name": "Jump Squats", "sets": 3, "reps": "10", "rest_seconds": 60 },
+                { "id": "ex_015", "name": "Side Plank", "sets": 3, "reps": "20 seconds each", "rest_seconds": 45 },
+                { "id": "ex_005", "name": "Mountain Climbers", "sets": 3, "reps": "30 total", "rest_seconds": 60 },
+                { "id": "ex_010", "name": "Bicycle Crunches", "sets": 3, "reps": "15 each side", "rest_seconds": 45 }
+              ]
+            },
+            {
+              "day": 3,
+              "name": "Full Body C",
+              "exercises": [
+                { "id": "ex_003", "name": "Plank", "sets": 3, "reps": "35 seconds", "rest_seconds": 45 },
+                { "id": "ex_002", "name": "Bodyweight Squats", "sets": 3, "reps": "18", "rest_seconds": 60 },
+                { "id": "ex_001", "name": "Push-ups", "sets": 3, "reps": "10-12", "rest_seconds": 60 },
+                { "id": "ex_051", "name": "Box Jumps (use stairs)", "sets": 3, "reps": "8", "rest_seconds": 60 },
+                { "id": "ex_021", "name": "Reverse Crunches", "sets": 3, "reps": "15", "rest_seconds": 45 }
+              ]
+            }
+          ]
+        },
+        "week_3": {
+          "focus": "Progressive Overload",
+          "days": [
+            {
+              "day": 1,
+              "name": "Full Body A",
+              "exercises": [
+                { "id": "ex_001", "name": "Push-ups", "sets": 4, "reps": "10-12", "rest_seconds": 55 },
+                { "id": "ex_002", "name": "Bodyweight Squats", "sets": 4, "reps": "15", "rest_seconds": 55 },
+                { "id": "ex_003", "name": "Plank", "sets": 3, "reps": "40 seconds", "rest_seconds": 40 },
+                { "id": "ex_059", "name": "Bulgarian Split Squats", "sets": 3, "reps": "8 each leg", "rest_seconds": 60 },
+                { "id": "ex_009", "name": "Glute Bridges", "sets": 4, "reps": "15", "rest_seconds": 45 }
+              ]
+            },
+            {
+              "day": 2,
+              "name": "Full Body B",
+              "exercises": [
+                { "id": "ex_011", "name": "Diamond Push-ups", "sets": 3, "reps": "6-8", "rest_seconds": 60 },
+                { "id": "ex_083", "name": "Jump Squats", "sets": 3, "reps": "12", "rest_seconds": 60 },
+                { "id": "ex_015", "name": "Side Plank", "sets": 3, "reps": "25 seconds each", "rest_seconds": 45 },
+                { "id": "ex_005", "name": "Mountain Climbers", "sets": 3, "reps": "40 total", "rest_seconds": 55 },
+                { "id": "ex_010", "name": "Bicycle Crunches", "sets": 4, "reps": "15 each side", "rest_seconds": 45 }
+              ]
+            },
+            {
+              "day": 3,
+              "name": "Full Body C",
+              "exercises": [
+                { "id": "ex_003", "name": "Plank", "sets": 3, "reps": "45 seconds", "rest_seconds": 40 },
+                { "id": "ex_058", "name": "Split Squats", "sets": 3, "reps": "10 each leg", "rest_seconds": 55 },
+                { "id": "ex_001", "name": "Push-ups", "sets": 4, "reps": "12-15", "rest_seconds": 55 },
+                { "id": "ex_061", "name": "Calf Raises", "sets": 4, "reps": "20", "rest_seconds": 40 },
+                { "id": "ex_046", "name": "Leg Raises", "sets": 3, "reps": "10", "rest_seconds": 45 }
+              ]
+            }
+          ]
+        },
+        "week_4": {
+          "name": "Challenge Week",
+          "focus": "Maximum Effort",
+          "days": [
+            {
+              "day": 1,
+              "name": "Full Body A",
+              "exercises": [
+                { "id": "ex_001", "name": "Push-ups", "sets": 4, "reps": "12-15", "rest_seconds": 50 },
+                { "id": "ex_002", "name": "Bodyweight Squats", "sets": 4, "reps": "20", "rest_seconds": 50 },
+                { "id": "ex_003", "name": "Plank", "sets": 3, "reps": "50 seconds", "rest_seconds": 40 },
+                { "id": "ex_004", "name": "Lunges", "sets": 4, "reps": "12 each leg", "rest_seconds": 50 },
+                { "id": "ex_006", "name": "Burpees", "sets": 3, "reps": "8", "rest_seconds": 60 }
+              ]
+            },
+            {
+              "day": 2,
+              "name": "Full Body B",
+              "exercises": [
+                { "id": "ex_001", "name": "Push-ups", "sets": 4, "reps": "AMRAP", "rest_seconds": 60 },
+                { "id": "ex_083", "name": "Jump Squats", "sets": 4, "reps": "15", "rest_seconds": 55 },
+                { "id": "ex_015", "name": "Side Plank", "sets": 3, "reps": "30 seconds each", "rest_seconds": 40 },
+                { "id": "ex_053", "name": "Skaters", "sets": 3, "reps": "20 total", "rest_seconds": 50 },
+                { "id": "ex_010", "name": "Bicycle Crunches", "sets": 4, "reps": "20 each side", "rest_seconds": 45 }
+              ]
+            },
+            {
+              "day": 3,
+              "name": "Final Test",
+              "exercises": [
+                { "id": "ex_001", "name": "Push-ups", "sets": 5, "reps": "MAX", "rest_seconds": 60 },
+                { "id": "ex_002", "name": "Bodyweight Squats", "sets": 5, "reps": "MAX", "rest_seconds": 60 },
+                { "id": "ex_006", "name": "Burpees", "sets": 3, "reps": "MAX", "rest_seconds": 90 },
+                { "id": "ex_003", "name": "Plank", "sets": 3, "reps": "MAX seconds", "rest_seconds": 60 },
+                { "id": "ex_005", "name": "Mountain Climbers", "sets": 3, "reps": "MAX", "rest_seconds": 60 }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "pro_plan_descriptions": {
+    "lose_fat_beginner": {
+      "name": "Fat Loss Beginner",
+      "focus": "Calorie burn through HIIT and strength",
+      "cardio_ratio": 60,
+      "strength_ratio": 40
+    },
+    "build_muscle_intermediate": {
+      "name": "Muscle Building Pro",
+      "focus": "Progressive overload with adequate protein timing",
+      "cardio_ratio": 20,
+      "strength_ratio": 80
+    },
+    "stay_healthy_general": {
+      "name": "General Fitness",
+      "focus": "Balanced mix of cardio, strength, and flexibility",
+      "cardio_ratio": 40,
+      "strength_ratio": 40,
+      "flexibility_ratio": 20
+    }
+  }
+}

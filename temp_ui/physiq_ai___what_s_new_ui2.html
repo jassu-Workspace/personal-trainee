@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Physiq-AI | What's New</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-dim": "#d8dadc",
+            "secondary-container": "#dae2fd",
+            "tertiary-fixed": "#ffddb8",
+            "tertiary-container": "#e29100",
+            "primary": "#006c49",
+            "inverse-surface": "#2d3133",
+            "on-tertiary-fixed-variant": "#653e00",
+            "secondary": "#565e74",
+            "on-primary": "#ffffff",
+            "inverse-on-surface": "#eff1f3",
+            "secondary-fixed": "#dae2fd",
+            "surface-tint": "#006c49",
+            "on-tertiary": "#ffffff",
+            "primary-container": "#10b981",
+            "on-secondary-fixed-variant": "#3f465c",
+            "on-secondary": "#ffffff",
+            "surface-variant": "#e0e3e5",
+            "secondary-fixed-dim": "#bec6e0",
+            "outline-variant": "#bbcabf",
+            "on-tertiary-fixed": "#2a1700",
+            "surface": "#f7f9fb",
+            "on-primary-fixed": "#002113",
+            "surface-container-low": "#f2f4f6",
+            "on-secondary-fixed": "#131b2e",
+            "on-background": "#191c1e",
+            "surface-container-lowest": "#ffffff",
+            "surface-container": "#eceef0",
+            "tertiary": "#855300",
+            "tertiary-fixed-dim": "#ffb95f",
+            "on-primary-container": "#00422b",
+            "on-secondary-container": "#5c647a",
+            "error": "#ba1a1a",
+            "surface-container-highest": "#e0e3e5",
+            "surface-bright": "#f7f9fb",
+            "on-error-container": "#93000a",
+            "outline": "#6c7a71",
+            "on-tertiary-container": "#523200",
+            "on-surface-variant": "#3c4a42",
+            "error-container": "#ffdad6",
+            "surface-container-high": "#e6e8ea",
+            "on-error": "#ffffff",
+            "background": "#f7f9fb",
+            "inverse-primary": "#4edea3",
+            "on-primary-fixed-variant": "#005236",
+            "primary-fixed": "#6ffbbe",
+            "primary-fixed-dim": "#4edea3",
+            "on-surface": "#191c1e"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "md": "16px",
+            "base": "4px",
+            "container-margin": "20px",
+            "xs": "8px",
+            "xl": "32px",
+            "sm": "12px",
+            "gutter": "16px",
+            "lg": "24px"
+          },
+          "fontFamily": {
+            "body-md": ["Inter"],
+            "label-md": ["Inter"],
+            "stats-lg": ["Inter"],
+            "headline-lg": ["Inter"],
+            "display-lg": ["Inter"],
+            "title-lg": ["Inter"],
+            "headline-lg-mobile": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-md": ["Inter"]
+          },
+          "fontSize": {
+            "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+            "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+            "stats-lg": ["32px", {"lineHeight": "32px", "fontWeight": "800"}],
+            "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+            "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+            "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+            "headline-lg-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+            "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .modal-backdrop {
+      backdrop-filter: blur(8px);
+      background-color: rgba(25, 28, 30, 0.4);
+    }
+    .bento-card {
+      box-shadow: 0px 4px 20px rgba(15, 23, 42, 0.05);
+    }
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+    .animate-float {
+      animation: float 3s ease-in-out infinite;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col">
+<!-- Background Dashboard Content (Simulated) -->
+<main class="flex-grow flex flex-col pb-20 pt-16">
+<header class="fixed top-0 w-full z-50 backdrop-blur-xl bg-surface/80 shadow-sm flex items-center justify-between px-container-margin h-16">
+<div class="font-display-lg text-headline-lg-mobile text-primary tracking-tight">Physiq-AI</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-on-surface-variant">search</span>
+<span class="material-symbols-outlined text-on-surface-variant">settings</span>
+</div>
+</header>
+<div class="px-container-margin py-lg space-y-xl opacity-20 blur-sm pointer-events-none">
+<section class="space-y-md">
+<div class="flex justify-between items-end">
+<h2 class="font-headline-md text-headline-md">Your Progress</h2>
+<span class="font-label-md text-label-md text-primary">View Insights</span>
+</div>
+<div class="grid grid-cols-2 gap-gutter">
+<div class="bento-card bg-surface-container-lowest rounded-xl p-md flex flex-col">
+<span class="font-label-md text-label-md text-secondary">Steps Today</span>
+<span class="font-stats-lg text-stats-lg text-primary">8,432</span>
+</div>
+<div class="bento-card bg-surface-container-lowest rounded-xl p-md flex flex-col">
+<span class="font-label-md text-label-md text-secondary">Calorie Burn</span>
+<span class="font-stats-lg text-stats-lg text-tertiary">1,240</span>
+</div>
+</div>
+</section>
+<section class="space-y-md">
+<h2 class="font-headline-md text-headline-md">Recent Workouts</h2>
+<div class="bg-surface-container-lowest rounded-xl p-md bento-card h-40"></div>
+</section>
+</div>
+</main>
+<!-- MODAL OVERLAY -->
+<div class="fixed inset-0 z-[100] flex items-center justify-center p-container-margin modal-backdrop transition-opacity duration-300" id="new-feature-modal">
+<!-- Modal Card -->
+<div class="bg-surface-container-lowest w-full max-w-md rounded-xl overflow-hidden shadow-[0px_10px_30px_rgba(15,23,42,0.1)] transform scale-100 transition-transform duration-300">
+<!-- Modal Header -->
+<div class="pt-xl pb-lg flex flex-col items-center text-center px-lg bg-gradient-to-b from-primary/5 to-transparent">
+<div class="w-20 h-20 bg-primary-container/20 rounded-full flex items-center justify-center mb-md animate-float">
+<span class="material-symbols-outlined text-[48px] text-primary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg-mobile text-on-surface mb-xs">What's New in v2.4</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">We've upgraded your experience with major improvements.</p>
+</div>
+<!-- Feature List -->
+<div class="px-lg pb-xl space-y-lg">
+<!-- Feature 1 -->
+<div class="flex items-start gap-md group">
+<div class="w-12 h-12 flex-shrink-0 bg-surface-container rounded-lg flex items-center justify-center text-primary group-hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined">restaurant</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-title-lg text-title-lg text-on-surface">300+ New Indian Foods</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Database expansion for better tracking of local favorites like Paneer Tikka and Ragi Dosa.</p>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="flex items-start gap-md group">
+<div class="w-12 h-12 flex-shrink-0 bg-surface-container rounded-lg flex items-center justify-center text-primary group-hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined">timer</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-title-lg text-title-lg text-on-surface">Smart Rest Timers</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Auto-adjusting rest periods based on your heart rate intensity and workout load.</p>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="flex items-start gap-md group">
+<div class="w-12 h-12 flex-shrink-0 bg-surface-container rounded-lg flex items-center justify-center text-primary group-hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-title-lg text-title-lg text-on-surface">Performance Boost</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Engineered for speed. Enjoy 50% faster loading times for your personalized dashboard.</p>
+</div>
+</div>
+</div>
+<!-- Button Footer -->
+<div class="px-lg pb-xl">
+<button class="w-full bg-primary hover:bg-on-primary-fixed-variant text-on-primary h-14 rounded-xl font-title-lg text-title-lg shadow-lg active:scale-[0.98] transition-all duration-200" onclick="closeModal()">
+          Explore Now
+        </button>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation (Shared Component Logic) -->
+<nav class="fixed bottom-0 left-0 w-full h-20 flex justify-around items-center px-4 pb-safe bg-surface shadow-[0px_-4px_20px_rgba(15,23,42,0.05)] border-t border-outline-variant/20 z-40">
+<div class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-5 py-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+<span class="font-label-md text-label-md">Today</span>
+</div>
+<div class="flex flex-col items-center justify-center text-secondary px-5 py-1">
+<span class="material-symbols-outlined">fitness_center</span>
+<span class="font-label-md text-label-md">Workouts</span>
+</div>
+<div class="flex flex-col items-center justify-center text-secondary px-5 py-1">
+<span class="material-symbols-outlined">restaurant</span>
+<span class="font-label-md text-label-md">Nutrition</span>
+</div>
+<div class="flex flex-col items-center justify-center text-secondary px-5 py-1">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</div>
+</nav>
+<script>
+    function closeModal() {
+      const modal = document.getElementById('new-feature-modal');
+      modal.classList.add('opacity-0');
+      modal.firstElementChild.classList.add('scale-95');
+      setTimeout(() => {
+        modal.style.display = 'none';
+        document.querySelector('main > div').classList.remove('opacity-20', 'blur-sm', 'pointer-events-none');
+      }, 300);
+    }
+
+    // Micro-interaction: Scale on press
+    document.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('mousedown', () => btn.classList.add('scale-95'));
+      btn.addEventListener('mouseup', () => btn.classList.remove('scale-95'));
+    });
+  </script>
+</body></html>
+
+<!-- Payment Checkout -->

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Physiq-AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "on-background": "#191c1e",
+                    "inverse-on-surface": "#eff1f3",
+                    "tertiary": "#855300",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#f7f9fb",
+                    "secondary-container": "#dae2fd",
+                    "primary": "#006c49",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#3f465c",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#002113",
+                    "tertiary-fixed": "#ffddb8",
+                    "surface-container-low": "#f2f4f6",
+                    "inverse-surface": "#2d3133",
+                    "on-tertiary-fixed": "#2a1700",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "background": "#f7f9fb",
+                    "surface-container": "#eceef0",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-container": "#523200",
+                    "outline": "#6c7a71",
+                    "on-primary-fixed-variant": "#005236",
+                    "on-secondary-container": "#5c647a",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#4edea3",
+                    "on-surface-variant": "#3c4a42",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#006c49",
+                    "surface": "#f7f9fb",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e0e3e5",
+                    "surface-dim": "#d8dadc",
+                    "tertiary-fixed-dim": "#ffb95f",
+                    "outline-variant": "#bbcabf",
+                    "on-secondary-fixed": "#131b2e",
+                    "primary-container": "#10b981",
+                    "on-surface": "#191c1e",
+                    "surface-container-high": "#e6e8ea",
+                    "primary-fixed-dim": "#4edea3",
+                    "secondary-fixed": "#dae2fd",
+                    "tertiary-container": "#e29100",
+                    "surface-container-highest": "#e0e3e5",
+                    "primary-fixed": "#6ffbbe",
+                    "secondary-fixed-dim": "#bec6e0",
+                    "secondary": "#565e74",
+                    "on-primary-container": "#00422b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-margin": "20px",
+                    "base": "4px",
+                    "sm": "12px",
+                    "xs": "8px",
+                    "md": "16px",
+                    "lg": "24px",
+                    "gutter": "16px",
+                    "xl": "32px"
+            },
+            "fontFamily": {
+                    "label-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "body-md": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "stats-lg": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "stats-lg": ["32px", {"lineHeight": "32px", "fontWeight": "800"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-state {
+            transform: scale(0.95);
+        }
+        .bento-card {
+            background: #ffffff;
+            box-shadow: 0px 4px 20px rgba(15, 23, 42, 0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .bento-card:hover {
+            box-shadow: 0px 8px 30px rgba(15, 23, 42, 0.08);
+        }
+        ::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary/20">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm h-16 flex items-center justify-between px-container-margin">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform p-2 -ml-2 text-on-surface-variant">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-on-surface">About</h1>
+</div>
+<div class="w-10 h-10 flex items-center justify-center">
+<!-- Space for top-right actions if needed -->
+</div>
+</header>
+<main class="pt-24 pb-32 px-container-margin max-w-2xl mx-auto space-y-lg">
+<!-- App Logo and Version -->
+<section class="flex flex-col items-center justify-center py-xl text-center space-y-md">
+<div class="w-24 h-24 bg-primary rounded-xl flex items-center justify-center shadow-lg transform rotate-3">
+<span class="material-symbols-outlined text-on-primary text-[48px]" style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+</div>
+<div class="space-y-base">
+<h2 class="font-display-lg text-headline-md text-primary tracking-tight">physiq-ai</h2>
+<p class="font-label-md text-label-md text-on-surface-variant opacity-70">v1.0.0 (Build 1)</p>
+</div>
+</section>
+<!-- Mission Statement -->
+<section class="bento-card p-lg rounded-xl border border-outline-variant/30">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-xs">Mission</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                Precision Fitness for the Indian Lifestyle. We combine advanced AI algorithms with a deep understanding of Indian dietary habits and environmental factors to help you achieve peak physical performance through science-backed coaching.
+            </p>
+</section>
+<!-- Changelog Section -->
+<section class="space-y-md">
+<div class="flex items-center justify-between">
+<h3 class="font-title-lg text-title-lg text-on-surface">What's New</h3>
+<span class="font-label-md text-label-md text-primary bg-primary/10 px-xs py-[2px] rounded-full">New Update</span>
+</div>
+<div class="space-y-sm">
+<div class="bento-card p-md rounded-xl flex gap-md items-start">
+<div class="bg-primary/10 text-primary p-2 rounded-lg">
+<span class="material-symbols-outlined">restaurant</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">Database Growth</h4>
+<p class="text-body-md text-on-surface-variant">Added 300+ regional Indian foods with precise macro breakdown.</p>
+</div>
+</div>
+<div class="bento-card p-md rounded-xl flex gap-md items-start">
+<div class="bg-primary/10 text-primary p-2 rounded-lg">
+<span class="material-symbols-outlined">calendar_today</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">Smart Training</h4>
+<p class="text-body-md text-on-surface-variant">New personalized workout plans tailored for home and gym environments.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section class="bento-card p-lg rounded-xl overflow-hidden relative">
+<div class="relative z-10 space-y-md">
+<h3 class="font-title-lg text-title-lg text-on-surface">Physiq-AI Team</h3>
+<div class="flex -space-x-3">
+<div class="w-12 h-12 rounded-full border-2 border-white overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="A close-up professional portrait of a fitness expert with a friendly smile, clean studio lighting with soft shadows, high-quality digital photography style consistent with a modern health app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCz1N4gJvKi71de52XnsbyBz9dcd57EOZRfD3nTRtm3NZxxyLUZiM2HurBbiD0NKTpKozMaZlfR7oj0IQzeIs9FQOdS4jue3qQBD2YM7psmPuyZ0ZdF-exWMGWTdwOo-Wds2kkmZrIg20U2oHCJuHSEwe4n3m8PRP5ylEsSrig2dG1kr8XKueyiawHLxm-nksqoJugR0cYol2Ng8fhVNhGMimhjq5n0EFqItnpLdgVHbjY5cBb5PsJ36uw6zKYoy87jL1JiSZCzjPI"/>
+</div>
+<div class="w-12 h-12 rounded-full border-2 border-white overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a software engineer for a tech company, warm indoor lighting, modern professional aesthetic, sharp focus on facial features, clean background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMEcKuxUwA955_F5dpSmHndhlSTg_56ulncvHH-rs2z0dgyQM4BkO17m4nJgdxkzV-I6EYK_Z2ojCJr74g-qt9IPFtSczzC0_dbV_HTG-rnIgB07Q5dXwpcwAxvmRJ6myTPfd3P-iST2_Sq4819cn7pRcNs_fbGeJ39sFlAbO8QeIZk35OGEjgXHl8hqw9Y_a88DomZJ_GfKDTvuBymQlj1f4NI8yArShcw9Q8GsqUeZ_vIUOAQyGpMx-JqZVyKLYtwkAd_URYxTI"/>
+</div>
+<div class="w-12 h-12 rounded-full border-2 border-white overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a nutrition scientist in a bright minimalist office, high-key lighting, soft clean aesthetic, professional and approachable expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQVjdMKC2WrwKzbDcO4qmHAeB_NbSPMLqSc9iS0oy4EaZsG-xMK6Qp86nXGCffsWACImy0WseNg8S_9CJEAyVVeshkLz4zlARQGKHMibmfkmbStPdrPzSRoQYStgqpjkjEXVjiVGeFq5EgfYG129-dpF4u6FN8Qc2tEKOX1IAOc7_d4gljhUkJBq9xEz-93HFiDzSikyzxwIIEK-wQ0q4YOvz0OIdIGm3tZ41nHz86CryhPtsdRkZGM5s9KKxS9CYjt7jyBRDT19I"/>
+</div>
+<div class="w-12 h-12 rounded-full border-2 border-white bg-primary-container/20 flex items-center justify-center text-primary font-bold text-xs">
+                        +8
+                    </div>
+</div>
+<p class="text-body-md text-on-surface-variant">A dedicated collective of athletes, data scientists, and nutritionists working to democratize elite health coaching.</p>
+</div>
+<!-- Decorative Background Pattern -->
+<div class="absolute top-0 right-0 opacity-10 pointer-events-none transform translate-x-1/4 -translate-y-1/4">
+<span class="material-symbols-outlined text-[120px] text-primary">groups</span>
+</div>
+</section>
+<!-- Links/Actions -->
+<section class="grid grid-cols-2 gap-md">
+<button class="bento-card flex flex-col items-center justify-center p-lg rounded-xl active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary mb-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md">Rate Us</span>
+</button>
+<button class="bento-card flex flex-col items-center justify-center p-lg rounded-xl active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary mb-xs" style="font-variation-settings: 'FILL' 1;">share</span>
+<span class="font-label-md text-label-md">Share App</span>
+</button>
+</section>
+<!-- Social Media Icons -->
+<section class="flex justify-center gap-xl py-md">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" href="#">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" href="#">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path></svg>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" href="#">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 4-8 4z"></path></svg>
+</a>
+</section>
+<!-- Copyright -->
+<footer class="text-center py-xl">
+<p class="font-label-md text-label-md text-outline">© 2024 Physiq-AI. All rights reserved.</p>
+</footer>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center py-sm px-gutter bg-surface shadow-[0px_-4px_20px_rgba(15,23,42,0.05)] rounded-t-xl z-50">
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors rounded-xl px-3 py-1">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors rounded-xl px-3 py-1">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-md text-label-md">Log</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors rounded-xl px-3 py-1">
+<span class="material-symbols-outlined">fitness_center</span>
+<span class="font-label-md text-label-md">Workouts</span>
+</button>
+<button class="flex flex-col items-center justify-center text-primary font-bold bg-primary-container/10 rounded-xl px-3 py-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</button>
+</nav>
+<script>
+        // Simple micro-interactions for the cards
+        document.querySelectorAll('.bento-card').forEach(card => {
+            card.addEventListener('touchstart', () => {
+                card.classList.add('active-state');
+            });
+            card.addEventListener('touchend', () => {
+                card.classList.remove('active-state');
+            });
+        });
+
+        // Native share simulation
+        const shareBtn = document.querySelector('button:has(span:contains("Share App"))') || 
+                         Array.from(document.querySelectorAll('button')).find(el => el.textContent.includes('Share App'));
+        
+        if (shareBtn) {
+            shareBtn.addEventListener('click', () => {
+                if (navigator.share) {
+                    navigator.share({
+                        title: 'Physiq-AI',
+                        text: 'Check out Physiq-AI for precision fitness tailored for the Indian lifestyle!',
+                        url: window.location.href
+                    }).catch(console.error);
+                } else {
+                    alert('Sharing is not supported on this browser.');
+                }
+            });
+        }
+
+        // Back arrow navigation
+        const backBtn = document.querySelector('button:has(span:contains("arrow_back"))');
+        if (backBtn) {
+            backBtn.addEventListener('click', () => {
+                window.history.back();
+            });
+        }
+    </script>
+</body></html>
+
+<!-- Help Center -->

@@ -1,0 +1,83 @@
+{
+  "description": "Water intake calculation formula and guidelines. Used to calculate personalized daily water targets.",
+  "formula": {
+    "base": "35ml per kg of body weight",
+    "activity_bonus": "Additional water based on activity level",
+    "total_daily": "base + activity_bonus"
+  },
+  "activity_bonuses": {
+    "sedentary": {
+      "bonus_ml": 0,
+      "description": "No additional water needed beyond base"
+    },
+    "light": {
+      "bonus_ml": 200,
+      "description": "+200ml for light activity"
+    },
+    "moderate": {
+      "bonus_ml": 350,
+      "description": "+350ml for moderate activity"
+    },
+    "active": {
+      "bonus_ml": 500,
+      "description": "+500ml for active lifestyle"
+    },
+    "very_active": {
+      "bonus_ml": 700,
+      "description": "+700ml for very active lifestyle"
+    }
+  },
+  "calculation_examples": [
+    {
+      "profile": "70kg sedentary person",
+      "calculation": "(70 × 35) + 0 = 2,450ml"
+    },
+    {
+      "profile": "70kg moderately active person",
+      "calculation": "(70 × 35) + 350 = 2,800ml"
+    },
+    {
+      "profile": "60kg active person",
+      "calculation": "(60 × 35) + 500 = 2,600ml"
+    },
+    {
+      "profile": "80kg very active person",
+      "calculation": "(80 × 35) + 700 = 3,500ml"
+    }
+  ],
+  "reference_table": {
+    "by_weight": {
+      "50_kg": { "base_ml": 1750, "with_moderate_activity": 2100 },
+      "55_kg": { "base_ml": 1925, "with_moderate_activity": 2275 },
+      "60_kg": { "base_ml": 2100, "with_moderate_activity": 2450 },
+      "65_kg": { "base_ml": 2275, "with_moderate_activity": 2625 },
+      "70_kg": { "base_ml": 2450, "with_moderate_activity": 2800 },
+      "75_kg": { "base_ml": 2625, "with_moderate_activity": 2975 },
+      "80_kg": { "base_ml": 2800, "with_moderate_activity": 3150 },
+      "85_kg": { "base_ml": 2975, "with_moderate_activity": 3325 },
+      "90_kg": { "base_ml": 3150, "with_moderate_activity": 3500 },
+      "100_kg": { "base_ml": 3500, "with_moderate_activity": 3850 }
+    }
+  },
+  "reminder_schedule": {
+    "description": "Default reminder times for water intake notifications",
+    "times": [
+      { "time": "08:00", "label": "Morning", "amount_ml": 250 },
+      { "time": "10:00", "label": "Mid-morning", "amount_ml": 250 },
+      { "time": "12:00", "label": "Lunch", "amount_ml": 250 },
+      { "time": "14:00", "label": "Afternoon", "amount_ml": 250 },
+      { "time": "16:00", "label": "Late afternoon", "amount_ml": 250 },
+      { "time": "18:00", "label": "Evening", "amount_ml": 250 },
+      { "time": "20:00", "label": "Night", "amount_ml": 250 }
+    ],
+    "note": "Total from reminders = 1,750ml. User needs to log remaining manually."
+  },
+  "tips": [
+    "Drink a glass of water first thing in the morning",
+    "Drink water before each meal",
+    "Extra water needed in hot/humid weather",
+    "Extra water during and after workouts",
+    "Tea, coffee, and juice count toward fluid intake but water is best",
+    "Check urine color — pale yellow means good hydration"
+  ]
+}

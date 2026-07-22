@@ -1,0 +1,197 @@
+{
+  "description": "Serving unit definitions for Indian foods. Each food has a base serving and 3-4 alternative options with multipliers for calorie calculation.",
+  "serving_options": {
+    "breakfast": {
+      "plate": [
+        { "unit": "small_plate", "weight_g": 100, "label": "Small Plate" },
+        { "unit": "plate", "weight_g": 150, "label": "Regular Plate" },
+        { "unit": "large_plate", "weight_g": 200, "label": "Large Plate" },
+        { "unit": "100g", "weight_g": 100, "label": "100g" }
+      ],
+      "piece": [
+        { "unit": "1_piece", "weight_g": 50, "label": "1 Piece" },
+        { "unit": "2_piece", "weight_g": 100, "label": "2 Pieces" },
+        { "unit": "3_piece", "weight_g": 150, "label": "3 Pieces" },
+        { "unit": "half_piece", "weight_g": 25, "label": "Half Piece" }
+      ],
+      "slice": [
+        { "unit": "1_slice", "weight_g": 30, "label": "1 Slice" },
+        { "unit": "2_slice", "weight_g": 60, "label": "2 Slices" },
+        { "unit": "half_slice", "weight_g": 15, "label": "Half Slice" }
+      ],
+      "scoop": [
+        { "unit": "1_scoop", "weight_g": 30, "label": "1 Scoop" },
+        { "unit": "2_scoop", "weight_g": 60, "label": "2 Scoops" },
+        { "unit": "half_scoop", "weight_g": 15, "label": "Half Scoop" }
+      ]
+    },
+    "main": {
+      "cup": [
+        { "unit": "half_cup", "weight_g": 75, "label": "Half Cup" },
+        { "unit": "cup", "weight_g": 150, "label": "1 Cup" },
+        { "unit": "large_cup", "weight_g": 200, "label": "Large Cup" },
+        { "unit": "100g", "weight_g": 100, "label": "100g" }
+      ],
+      "plate": [
+        { "unit": "quarter_plate", "weight_g": 100, "label": "Quarter Plate" },
+        { "unit": "half_plate", "weight_g": 200, "label": "Half Plate" },
+        { "unit": "plate", "weight_g": 400, "label": "Full Plate" }
+      ],
+      "piece": [
+        { "unit": "1_piece", "weight_g": 40, "label": "1 Piece" },
+        { "unit": "2_piece", "weight_g": 80, "label": "2 Pieces" },
+        { "unit": "3_piece", "weight_g": 120, "label": "3 Pieces" },
+        { "unit": "half_piece", "weight_g": 20, "label": "Half Piece" }
+      ],
+      "breast": [
+        { "unit": "half_breast", "weight_g": 100, "label": "Half Breast" },
+        { "unit": "breast", "weight_g": 200, "label": "Full Breast" }
+      ],
+      "thigh": [
+        { "unit": "1_thigh", "weight_g": 120, "label": "1 Thigh" },
+        { "unit": "2_thigh", "weight_g": 240, "label": "2 Thighs" }
+      ],
+      "fillet": [
+        { "unit": "half_fillet", "weight_g": 75, "label": "Half Fillet" },
+        { "unit": "fillet", "weight_g": 150, "label": "Full Fillet" }
+      ],
+      "can": [
+        { "unit": "half_can", "weight_g": 75, "label": "Half Can" },
+        { "unit": "can", "weight_g": 150, "label": "Full Can" }
+      ],
+      "stick": [
+        { "unit": "1_stick", "weight_g": 80, "label": "1 Stick" },
+        { "unit": "2_stick", "weight_g": 160, "label": "2 Sticks" }
+      ],
+      "cube": [
+        { "unit": "1_cube", "weight_g": 20, "label": "1 Cube" },
+        { "unit": "2_cube", "weight_g": 40, "label": "2 Cubes" },
+        { "unit": "3_cube", "weight_g": 60, "label": "3 Cubes" }
+      ],
+      "bar": [
+        { "unit": "half_bar", "weight_g": 30, "label": "Half Bar" },
+        { "unit": "bar", "weight_g": 60, "label": "Full Bar" }
+      ],
+      "pack": [
+        { "unit": "half_pack", "weight_g": 35, "label": "Half Pack" },
+        { "unit": "pack", "weight_g": 70, "label": "Full Pack" }
+      ]
+    },
+    "side": {
+      "cup": [
+        { "unit": "half_cup", "weight_g": 75, "label": "Half Cup" },
+        { "unit": "cup", "weight_g": 150, "label": "1 Cup" },
+        { "unit": "large_cup", "weight_g": 200, "label": "Large Cup" }
+      ],
+      "teaspoon": [
+        { "unit": "teaspoon", "weight_g": 5, "label": "1 Tsp" },
+        { "unit": "tablespoon", "weight_g": 15, "label": "1 Tbsp" }
+      ],
+      "piece": [
+        { "unit": "1_piece", "weight_g": 10, "label": "1 Piece" },
+        { "unit": "2_piece", "weight_g": 20, "label": "2 Pieces" },
+        { "unit": "3_piece", "weight_g": 30, "label": "3 Pieces" }
+      ]
+    },
+    "snack": {
+      "piece": [
+        { "unit": "1_piece", "weight_g": 30, "label": "1 Piece" },
+        { "unit": "2_piece", "weight_g": 60, "label": "2 Pieces" },
+        { "unit": "3_piece", "weight_g": 90, "label": "3 Pieces" }
+      ],
+      "plate": [
+        { "unit": "small_plate", "weight_g": 80, "label": "Small Plate" },
+        { "unit": "plate", "weight_g": 150, "label": "Regular Plate" },
+        { "unit": "large_plate", "weight_g": 200, "label": "Large Plate" }
+      ],
+      "handful": [
+        { "unit": "small_handful", "weight_g": 15, "label": "Small Handful" },
+        { "unit": "handful", "weight_g": 30, "label": "Handful" },
+        { "unit": "large_handful", "weight_g": 50, "label": "Large Handful" }
+      ],
+      "slice": [
+        { "unit": "slice", "weight_g": 100, "label": "1 Slice" },
+        { "unit": "slice_large", "weight_g": 150, "label": "Large Slice" }
+      ],
+      "tablespoon": [
+        { "unit": "tablespoon", "weight_g": 16, "label": "1 Tbsp" },
+        { "unit": "half_tbsp", "weight_g": 8, "label": "Half Tbsp" }
+      ],
+      "teaspoon": [
+        { "unit": "teaspoon", "weight_g": 7, "label": "1 Tsp" },
+        { "unit": "half_tsp", "weight_g": 3.5, "label": "Half Tsp" }
+      ],
+      "pack": [
+        { "unit": "pack", "weight_g": 70, "label": "Full Pack" },
+        { "unit": "half_pack", "weight_g": 35, "label": "Half Pack" }
+      ],
+      "spoon": [
+        { "unit": "spoon", "weight_g": 30, "label": "1 Spoon" },
+        { "unit": "half_spoon", "weight_g": 15, "label": "Half Spoon" }
+      ],
+      "cup": [
+        { "unit": "cup", "weight_g": 60, "label": "1 Cup" },
+        { "unit": "half_cup", "weight_g": 30, "label": "Half Cup" }
+      ]
+    },
+    "beverage": {
+      "cup": [
+        { "unit": "small_cup", "weight_g": 100, "label": "Small Cup (100ml)" },
+        { "unit": "cup", "weight_g": 200, "label": "Medium Cup (200ml)" },
+        { "unit": "large_cup", "weight_g": 300, "label": "Large Cup (300ml)" }
+      ],
+      "glass": [
+        { "unit": "half_glass", "weight_g": 125, "label": "Half Glass" },
+        { "unit": "glass", "weight_g": 250, "label": "Full Glass" },
+        { "unit": "large_glass", "weight_g": 400, "label": "Large Glass" }
+      ],
+      "scoop": [
+        { "unit": "scoop", "weight_g": 30, "label": "1 Scoop" },
+        { "unit": "2_scoop", "weight_g": 60, "label": "2 Scoops" }
+      ]
+    },
+    "dessert": {
+      "cup": [
+        { "unit": "quarter_cup", "weight_g": 60, "label": "Quarter Cup" },
+        { "unit": "half_cup", "weight_g": 100, "label": "Half Cup" },
+        { "unit": "cup", "weight_g": 150, "label": "Full Cup" },
+        { "unit": "large_cup", "weight_g": 200, "label": "Large Cup" }
+      ],
+      "piece": [
+        { "unit": "1_piece", "weight_g": 40, "label": "1 Piece" },
+        { "unit": "2_piece", "weight_g": 80, "label": "2 Pieces" },
+        { "unit": "3_piece", "weight_g": 120, "label": "3 Pieces" },
+        { "unit": "half_piece", "weight_g": 20, "label": "Half Piece" }
+      ],
+      "scoop": [
+        { "unit": "scoop", "weight_g": 60, "label": "1 Scoop" },
+        { "unit": "2_scoop", "weight_g": 120, "label": "2 Scoops" }
+      ],
+      "slice": [
+        { "unit": "slice", "weight_g": 80, "label": "1 Slice" },
+        { "unit": "large_slice", "weight_g": 120, "label": "Large Slice" }
+      ]
+    },
+    "bread": {
+      "piece": [
+        { "unit": "1_piece", "weight_g": 40, "label": "1 Roti/Chapati" },
+        { "unit": "2_piece", "weight_g": 80, "label": "2 Rotis/Chapatis" },
+        { "unit": "3_piece", "weight_g": 120, "label": "3 Rotis/Chapatis" },
+        { "unit": "half_piece", "weight_g": 20, "label": "Half Roti/Chapati" }
+      ],
+      "slice": [
+        { "unit": "1_slice", "weight_g": 30, "label": "1 Bread Slice" },
+        { "unit": "2_slice", "weight_g": 60, "label": "2 Bread Slices" },
+        { "unit": "half_slice", "weight_g": 15, "label": "Half Slice" }
+      ]
+    }
+  },
+  "calculation_note": "To calculate nutrition for any serving: food_base_value × (selected_weight_g / food_serving_size_g)",
+  "example": {
+    "food": "Poha",
+    "base_calories": 270,
+    "base_serving_g": 150,
+    "large_plate_g": 200,
+    "calculation": "270 × (200 / 150) = 360 calories for large plate"
+  }
+}

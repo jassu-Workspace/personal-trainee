@@ -1,0 +1,14 @@
+{
+  "market_name": "Fitness App for Digitized Personal Training (US)",
+  "top_down": {
+    "total_market_value": 2000000000,
+    "serviceable_fraction": 0.2,
+    "reachable_share": 0.01
+  },
+  "bottoms_up": {
+    "total_potential_customers": 20000000,
+    "annual_price": 60,
+    "serviceable_fraction": 0.2,
+    "realistic_adoption": 0.02
+  }
+}

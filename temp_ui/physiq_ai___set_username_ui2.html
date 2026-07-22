@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Physiq-AI | Set Username</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#3f465c",
+                        "surface-container-low": "#f2f4f6",
+                        "secondary-fixed-dim": "#bec6e0",
+                        "primary": "#006c49",
+                        "outline-variant": "#bbcabf",
+                        "surface-container-highest": "#e0e3e5",
+                        "primary-container": "#10b981",
+                        "inverse-primary": "#4edea3",
+                        "on-surface": "#191c1e",
+                        "on-background": "#191c1e",
+                        "surface": "#f7f9fb",
+                        "secondary": "#565e74",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "surface-variant": "#e0e3e5",
+                        "surface-tint": "#006c49",
+                        "on-primary-fixed": "#002113",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#eff1f3",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#131b2e",
+                        "primary-fixed-dim": "#4edea3",
+                        "primary-fixed": "#6ffbbe",
+                        "secondary-container": "#dae2fd",
+                        "surface-container-high": "#e6e8ea",
+                        "on-primary-container": "#00422b",
+                        "tertiary-container": "#e29100",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "surface-container": "#eceef0",
+                        "on-surface-variant": "#3c4a42",
+                        "tertiary-fixed": "#ffddb8",
+                        "on-tertiary-fixed": "#2a1700",
+                        "inverse-surface": "#2d3133",
+                        "surface-bright": "#f7f9fb",
+                        "background": "#f7f9fb",
+                        "secondary-fixed": "#dae2fd",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed-variant": "#005236",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#523200",
+                        "on-secondary-container": "#5c647a",
+                        "outline": "#6c7a71",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#d8dadc",
+                        "tertiary": "#855300"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "xs": "8px",
+                        "sm": "12px",
+                        "container-margin": "20px",
+                        "gutter": "16px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "stats-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "stats-lg": ["32px", {"lineHeight": "32px", "fontWeight": "800"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        
+        .onboarding-canvas {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-color: #f7f9fb;
+        }
+
+        .input-focus-ring:focus-within {
+            border-color: #006c49;
+            box-shadow: 0 0 0 1px #006c49;
+        }
+
+        .fade-in {
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<div class="onboarding-canvas relative overflow-hidden">
+<!-- Header / Progress Area -->
+<header class="fixed top-0 w-full z-50 px-container-margin h-16 flex items-center justify-between backdrop-blur-xl bg-surface/80">
+<button aria-label="Go back" class="w-10 h-10 flex items-center justify-center rounded-full active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-on-surface">arrow_back</span>
+</button>
+<div class="flex-1 flex justify-center px-lg">
+<div class="w-full max-w-[120px] h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full w-[85%] bg-primary-container transition-all duration-700 ease-out"></div>
+</div>
+</div>
+<div class="w-10"></div> <!-- Spacer for symmetry -->
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col pt-24 pb-32 px-container-margin max-w-lg mx-auto w-full fade-in">
+<!-- Headline & Subtitle -->
+<section class="mb-xl">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-xs tracking-tight">
+                    Choose your username
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    This is how you'll appear to the community and on your profile.
+                </p>
+</section>
+<!-- Input Field Section -->
+<section class="space-y-sm">
+<div class="relative group">
+<div class="flex items-center bg-surface-container-low rounded-xl px-md h-[56px] border-2 border-transparent transition-all input-focus-ring">
+<span class="text-on-surface-variant font-title-lg mr-xs">@</span>
+<input autocomplete="off" class="bg-transparent border-none focus:ring-0 w-full p-0 font-title-lg text-on-surface placeholder:text-outline-variant" id="username-input" placeholder="username" type="text"/>
+<div class="hidden" id="validation-spinner">
+<svg class="animate-spin h-5 w-5 text-primary" fill="none" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+<path class="opacity-75" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" fill="currentColor"></path>
+</svg>
+</div>
+</div>
+</div>
+<!-- Validation Messages -->
+<div class="min-h-[20px] px-base" id="validation-area">
+<p class="hidden text-primary font-label-md flex items-center gap-1" id="msg-available">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+                        Username is available
+                    </p>
+<p class="hidden text-error font-label-md flex items-center gap-1" id="msg-taken">
+<span class="material-symbols-outlined text-[16px]">cancel</span>
+                        Username taken
+                    </p>
+</div>
+</section>
+<!-- Suggestions -->
+<section class="mt-lg">
+<h2 class="font-label-md text-label-md text-on-surface-variant uppercase mb-sm">Suggested Usernames</h2>
+<div class="flex flex-wrap gap-sm">
+<button class="suggestion-chip px-md py-xs rounded-full bg-secondary-container/30 text-on-secondary-container border border-outline-variant/30 font-label-md hover:bg-secondary-container transition-colors active:scale-95">
+                        physiq_alex
+                    </button>
+<button class="suggestion-chip px-md py-xs rounded-full bg-secondary-container/30 text-on-secondary-container border border-outline-variant/30 font-label-md hover:bg-secondary-container transition-colors active:scale-95">
+                        fitness_pro92
+                    </button>
+<button class="suggestion-chip px-md py-xs rounded-full bg-secondary-container/30 text-on-secondary-container border border-outline-variant/30 font-label-md hover:bg-secondary-container transition-colors active:scale-95">
+                        zenith_fit
+                    </button>
+<button class="suggestion-chip px-md py-xs rounded-full bg-secondary-container/30 text-on-secondary-container border border-outline-variant/30 font-label-md hover:bg-secondary-container transition-colors active:scale-95">
+                        aura_warrior
+                    </button>
+</div>
+</section>
+<!-- Illustration / Atmospheric element -->
+<div class="mt-xl opacity-20 pointer-events-none flex justify-center">
+<div class="w-64 h-64 relative">
+
+</div>
+</div>
+</main>
+<!-- Footer Actions -->
+<footer class="fixed bottom-0 w-full p-container-margin bg-surface/80 backdrop-blur-md max-w-lg mx-auto left-0 right-0">
+<div class="flex flex-col gap-sm">
+<button class="w-full h-[56px] bg-primary-container text-on-primary-container font-title-lg rounded-xl shadow-lg hover:opacity-90 active:scale-[0.98] transition-all flex items-center justify-center gap-2" id="continue-btn">
+                    Continue
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="w-full py-xs text-on-surface-variant font-label-md hover:text-on-surface transition-colors">
+                    Skip for now
+                </button>
+</div>
+</footer>
+</div>
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const input = document.getElementById('username-input');
+            const availableMsg = document.getElementById('msg-available');
+            const takenMsg = document.getElementById('msg-taken');
+            const spinner = document.getElementById('validation-spinner');
+            const suggestionChips = document.querySelectorAll('.suggestion-chip');
+            const continueBtn = document.getElementById('continue-btn');
+
+            let timeout = null;
+
+            // Simple validation simulation
+            input.addEventListener('input', (e) => {
+                const value = e.target.value.trim();
+                
+                // Reset messages
+                availableMsg.classList.add('hidden');
+                takenMsg.classList.add('hidden');
+                
+                if (value.length < 3) {
+                    spinner.classList.add('hidden');
+                    return;
+                }
+
+                spinner.classList.remove('hidden');
+
+                clearTimeout(timeout);
+                timeout = setTimeout(() => {
+                    spinner.classList.add('hidden');
+                    // Mock logic: even length is available, odd is taken
+                    if (value.length % 2 === 0) {
+                        availableMsg.classList.remove('hidden');
+                    } else {
+                        takenMsg.classList.remove('hidden');
+                    }
+                }, 800);
+            });
+
+            // Handle suggestion clicks
+            suggestionChips.forEach(chip => {
+                chip.addEventListener('click', () => {
+                    const text = chip.textContent.trim();
+                    input.value = text;
+                    // Trigger input event manually
+                    input.dispatchEvent(new Event('input'));
+                });
+            });
+
+            // Button interaction
+            continueBtn.addEventListener('click', () => {
+                const value = input.value.trim();
+                if (value.length >= 3) {
+                    continueBtn.innerHTML = `
+                        <svg class="animate-spin h-5 w-5 text-on-primary-container" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                        </svg>
+                        Setting up...
+                    `;
+                    setTimeout(() => {
+                        alert('Username set successfully! Navigating to your dashboard...');
+                    }, 1500);
+                } else {
+                    input.closest('.input-focus-ring').classList.add('border-error');
+                    setTimeout(() => {
+                        input.closest('.input-focus-ring').classList.remove('border-error');
+                    }, 2000);
+                }
+            });
+        });
+    </script>
+</body></html>

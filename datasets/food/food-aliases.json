@@ -1,0 +1,459 @@
+{
+  "description": "Regional language aliases for Indian food items. Used for search functionality so users can find foods in their preferred language.",
+  "aliases": {
+    "food_001": {
+      "english": "Poha",
+      "regional_names": {
+        "hindi": "पोहा",
+        "telugu": "అతుకుల ఉప్మా",
+        "tamil": "அவல் உப்மா",
+        "kannada": "ಪೊಹಾ",
+        "marathi": "पोहा",
+        "gujarati": "પોહા",
+        "bengali": "পোহা",
+        "malayalam": "പൊഹ"
+      },
+      "common_names": ["Aval upma", "Atukula upma", "Chivda", "Povha", "Avalakki"]
+    },
+    "food_002": {
+      "english": "Upma",
+      "regional_names": {
+        "hindi": "उपमा",
+        "telugu": "ఉప్మా",
+        "tamil": "உப்புமா",
+        "kannada": "ಉಪ್ಪಿಟ್ಟು",
+        "marathi": "उपमा",
+        "gujarati": "ઉપમા",
+        "bengali": "উপমা",
+        "malayalam": "ഉപ്പുമാ"
+      },
+      "common_names": ["Upma", "Uppittu", "Sooji upma", "Rava upma"]
+    },
+    "food_003": {
+      "english": "Idli",
+      "regional_names": {
+        "hindi": "इडली",
+        "telugu": "ఇడ్లీ",
+        "tamil": "இட்லி",
+        "kannada": "ಇಡ್ಲಿ",
+        "marathi": "इडली",
+        "gujarati": "ઈડલી",
+        "bengali": "ইডলি",
+        "malayalam": "ഇഡ്ലി"
+      },
+      "common_names": ["Idly", "Rice cake"]
+    },
+    "food_004": {
+      "english": "Dosa (Plain)",
+      "regional_names": {
+        "hindi": "डोसा",
+        "telugu": "దోశ",
+        "tamil": "தோசை",
+        "kannada": "ದೋಸೆ",
+        "marathi": "दोसा",
+        "gujarati": "દોસા",
+        "bengali": "ডোসা",
+        "malayalam": "ദോശ"
+      },
+      "common_names": ["Dose", "Dosai", "Rice crepe"]
+    },
+    "food_005": {
+      "english": "Masala Dosa",
+      "regional_names": {
+        "hindi": "मसाला डोसा",
+        "telugu": "మసాలా దోశ",
+        "tamil": "மசாலா தோசை",
+        "kannada": "ಮಸಾಲೆ ದೋಸೆ",
+        "marathi": "मसाला दोसा",
+        "gujarati": "મસાલા દોસા",
+        "bengali": "মসলা ডোসা",
+        "malayalam": "മസാല ദോശ"
+      },
+      "common_names": ["Masala dose", "Stuffed dosa", "Potato dosa"]
+    },
+    "food_007": {
+      "english": "Chapati",
+      "regional_names": {
+        "hindi": "चपाती",
+        "telugu": "రొట్టె",
+        "tamil": "ரொட்டி",
+        "kannada": "ರೊಟ್ಟಿ",
+        "marathi": "पोळी",
+        "gujarati": "રોટલી",
+        "bengali": "রুটি",
+        "malayalam": "ചപ്പാതി"
+      },
+      "common_names": ["Roti", "Phulka", "Rotti", "Rotli", "Ruti", "Poli"]
+    },
+    "food_008": {
+      "english": "Plain Rice (Cooked)",
+      "regional_names": {
+        "hindi": "चावल",
+        "telugu": "అన్నం",
+        "tamil": "சாதம்",
+        "kannada": "ಅನ್ನ",
+        "marathi": "भात",
+        "gujarati": "ભાત",
+        "bengali": "ভাত",
+        "malayalam": "ചോർ"
+      },
+      "common_names": ["Rice", "Annam", "Sadam", "Bhat", "Chawal", "Choru"]
+    },
+    "food_011": {
+      "english": "Biryani (Chicken)",
+      "regional_names": {
+        "hindi": "चिकन बिरयानी",
+        "telugu": "చికెన్ బిర్యానీ",
+        "tamil": "சிக்கன் பிரியாணி",
+        "kannada": "ಚಿಕನ್ ಬಿರಿಯಾನಿ",
+        "marathi": "चिकन बिर्याणी",
+        "gujarati": "ચિકન બિરિયાની",
+        "bengali": "চিকেন বিরিয়ানি",
+        "malayalam": "ചിക്കൻ ബിരിയാണി"
+      },
+      "common_names": ["Chicken biryani", "Biryani", "Biriyani"]
+    },
+    "food_013": {
+      "english": "Butter Chicken",
+      "regional_names": {
+        "hindi": "बटर चिकन",
+        "telugu": "బట్టర్ చికెన్",
+        "tamil": "பட்டர் சிக்கன்",
+        "kannada": "ಬಟರ್ ಚಿಕನ್",
+        "marathi": "बटर चिकन",
+        "gujarati": "બટર ચિકન",
+        "bengali": "বাটার চিকেন",
+        "malayalam": "ബട്ടർ ചിക്കൻ"
+      },
+      "common_names": ["Murgh makhani", "Chicken makhani", "Butter chicken masala"]
+    },
+    "food_017": {
+      "english": "Dal Tadka",
+      "regional_names": {
+        "hindi": "दाल तड़का",
+        "telugu": "పప్పు తాడక",
+        "tamil": "தாளித்த பருப்பு",
+        "kannada": "ದಾಲ್ ತಡ್ಕಾ",
+        "marathi": "दाल तडका",
+        "gujarati": "દાળ તડકા",
+        "bengali": "ডাল তড়কা",
+        "malayalam": "ദാൽ താളിപ്പ്"
+      },
+      "common_names": ["Tadka dal", "Tadka", "Seasoned lentils"]
+    },
+    "food_018": {
+      "english": "Dal Makhani",
+      "regional_names": {
+        "hindi": "दाल मखनी",
+        "telugu": "దాల్ మఖనీ",
+        "tamil": "தால் மகனி",
+        "kannada": "ದಾಲ್ ಮಖನಿ",
+        "marathi": "दाल मखणी",
+        "gujarati": "દાળ મખણી",
+        "bengali": "ডাল মখনি",
+        "malayalam": "ദാൽ മഖനി"
+      },
+      "common_names": ["Makhani dal", "Creamy black lentils"]
+    },
+    "food_019": {
+      "english": "Sambar",
+      "regional_names": {
+        "hindi": "सांभर",
+        "telugu": "సాంబారు",
+        "tamil": "சாம்பார்",
+        "kannada": "ಸಾಂಬಾರು",
+        "marathi": "सांभर",
+        "gujarati": "સાંબાર",
+        "bengali": "সম্বার",
+        "malayalam": "സാമ്പാർ"
+      },
+      "common_names": ["Sambhar", "Sambaru", "Sambharu", "Lentil stew"]
+    },
+    "food_020": {
+      "english": "Rasam",
+      "regional_names": {
+        "hindi": "रसम",
+        "telugu": "రసం",
+        "tamil": "ரசம்",
+        "kannada": "ರಸಂ",
+        "marathi": "रसम",
+        "gujarati": "રસમ",
+        "bengali": "রসম",
+        "malayalam": "രസം"
+      },
+      "common_names": ["Rasam", "Saaru", "Chaaru", "Pepper water", "Tomato rasam"]
+    },
+    "food_021": {
+      "english": "Palak Paneer",
+      "regional_names": {
+        "hindi": "पालक पनीर",
+        "telugu": "పాలక్ పనీర్",
+        "tamil": "பாலக் பனீர்",
+        "kannada": "ಪಾಲಕ್ ಪನೀರ್",
+        "marathi": "पालक पनीर",
+        "gujarati": "પાલક પનીર",
+        "bengali": "পালক পনির",
+        "malayalam": "പാലക് പനീർ"
+      },
+      "common_names": ["Spinach paneer", "Saag paneer", "Palak paneer masala"]
+    },
+    "food_022": {
+      "english": "Paneer Butter Masala",
+      "regional_names": {
+        "hindi": "पनीर बटर मसाला",
+        "telugu": "పనీర్ బట్టర్ మసాలా",
+        "tamil": "பனீர் பட்டர் மசாலா",
+        "kannada": "ಪನೀರ್ ಬಟರ್ ಮಸಾಲಾ",
+        "marathi": "पनीर बटर मसाला",
+        "gujarati": "પનીર બટર મસાલા",
+        "bengali": "পনির বাটার মসলা",
+        "malayalam": "പനീർ ബട്ടർ മസാല"
+      },
+      "common_names": ["PBM", "Paneer makhani", "Butter paneer"]
+    },
+    "food_028": {
+      "english": "Chole (Chickpea Curry)",
+      "regional_names": {
+        "hindi": "छोले",
+        "telugu": "చాణల కూర",
+        "tamil": "கொண்டக்கய் குழம்பு",
+        "kannada": "ಚಣಕೆ ಕರಿ",
+        "marathi": "छोले",
+        "gujarati": "છોલે",
+        "bengali": "ছোলার ডাল",
+        "malayalam": "കടല ചോറ"
+      },
+      "common_names": ["Chana masala", "Chickpea curry", "Chhole", "Chana"]
+    },
+    "food_029": {
+      "english": "Rajma (Kidney Bean Curry)",
+      "regional_names": {
+        "hindi": "राजमा",
+        "telugu": "నిల్లి పప్పు కూర",
+        "tamil": "ராஜ்மா",
+        "kannada": "ರಾಜ್ಮಾ",
+        "marathi": "राजमा",
+        "gujarati": "રાજમા",
+        "bengali": "রাজমা",
+        "malayalam": "രാജ്മ"
+      },
+      "common_names": ["Rajma", "Kidney bean curry", "Rajma chawal", "Razma"]
+    },
+    "food_033": {
+      "english": "Egg (Boiled)",
+      "regional_names": {
+        "hindi": "उबला अंडा",
+        "telugu": "ఉడకబెట్టిన గుడ్డు",
+        "tamil": "வேகவைத்த முட்டை",
+        "kannada": "ಬೇಯಿಸಿದ ಮೊಟ್ಟೆ",
+        "marathi": "उबले अंडे",
+        "gujarati": "ઉબળું ઇંડું",
+        "bengali": "সেদ্ড়া ডিম",
+        "malayalam": "വേവിച്ച മുട്ട"
+      },
+      "common_names": ["Boiled egg", "Uble ande", "Muttai", "Guddu"]
+    },
+    "food_036": {
+      "english": "Paratha (Plain)",
+      "regional_names": {
+        "hindi": "पराठा",
+        "telugu": "పరాటా",
+        "tamil": "பரோட்டா",
+        "kannada": "ಪರೋಟ",
+        "marathi": "पराठा",
+        "gujarati": "પરાઠો",
+        "bengali": "পরোটা",
+        "malayalam": "പൊറോട്ട"
+      },
+      "common_names": ["Parantha", "Porotta", "Parota", "Lacha paratha"]
+    },
+    "food_037": {
+      "english": "Aloo Paratha",
+      "regional_names": {
+        "hindi": "आलू पराठा",
+        "telugu": "ఆలూ పరాటా",
+        "tamil": "உருளைக்கிழங்கு பரோட்டா",
+        "kannada": "ಆಲೂ ಪರೋಟ",
+        "marathi": "आलू पराठा",
+        "gujarati": "આલુ પરાઠો",
+        "bengali": "আলুর পরোটা",
+        "malayalam": "ഉരുളക്കിഴങ്ങ് പൊറോട്ട"
+      },
+      "common_names": ["Potato paratha", "Aloo parantha", "Stuffed paratha"]
+    },
+    "food_043": {
+      "english": "Curd (Plain)",
+      "regional_names": {
+        "hindi": "दही",
+        "telugu": "పెరుగు",
+        "tamil": "தயிர்",
+        "kannada": "ಮೊಸರು",
+        "marathi": "दही",
+        "gujarati": "દહીં",
+        "bengali": "দই",
+        "malayalam": "തൈര്"
+      },
+      "common_names": ["Dahi", "Perugu", "Thayir", "Mosaru", "Curd", "Yogurt"]
+    },
+    "food_048": {
+      "english": "Buttermilk",
+      "regional_names": {
+        "hindi": "छाछ",
+        "telugu": "మజ్జిగ",
+        "tamil": "மோர்",
+        "kannada": "ಮಜ್ಜಿಗೆ",
+        "marathi": "ताक",
+        "gujarati": "છાશ",
+        "bengali": "মটন",
+        "malayalam": "മൊര്"
+      },
+      "common_names": ["Chaas", "Majjiga", "Mor", "Majjige", "Taak", "Lassi ka paani"]
+    },
+    "food_051": {
+      "english": "Masala Chai",
+      "regional_names": {
+        "hindi": "मसाला चाय",
+        "telugu": "మసాలా టీ",
+        "tamil": "மசாலா தேநீர்",
+        "kannada": "ಮಸಾಲಾ ಚಹಾ",
+        "marathi": "मसाला चहा",
+        "gujarati": "મસાલા ચા",
+        "bengali": "মসলা চা",
+        "malayalam": "മസാല ചായ"
+      },
+      "common_names": ["Chai", "Tea", "Chaha", "Chah", "Filter tea", "Cutting chai"]
+    },
+    "food_059": {
+      "english": "Samosa",
+      "regional_names": {
+        "hindi": "समोसा",
+        "telugu": "సమోసా",
+        "tamil": "சமோசா",
+        "kannada": "ಸಮೋಸಾ",
+        "marathi": "समोसा",
+        "gujarati": "સમોસો",
+        "bengali": "সিঙাড়া",
+        "malayalam": "സമോസ"
+      },
+      "common_names": ["Samosa", "Singara", "Sambusak", "Pyramid snack"]
+    },
+    "food_062": {
+      "english": "Vada Pav",
+      "regional_names": {
+        "hindi": "वड़ा पाव",
+        "telugu": "వడ పావ్",
+        "tamil": "வட பாவ்",
+        "kannada": "ವಡ ಪಾವ್",
+        "marathi": "वडा पाव",
+        "gujarati": "વડા પાવ",
+        "bengali": "ভাড়া পাও",
+        "malayalam": "വട പാവ്"
+      },
+      "common_names": ["Wada pav", "Vada pao", "Mumbai burger", "Poori bhaji"]
+    },
+    "food_063": {
+      "english": "Pav Bhaji",
+      "regional_names": {
+        "hindi": "पाव भाजी",
+        "telugu": "పావ్ భాజీ",
+        "tamil": "பாவ் பாஜி",
+        "kannada": "ಪಾವ್ ಭಾಜಿ",
+        "marathi": "पाव भाजी",
+        "gujarati": "પાવ ભાજી",
+        "bengali": "পাও ভাজি",
+        "malayalam": "പാവ് ഭാജി"
+      },
+      "common_names": ["Pav bhaji", "Pao bhaji", "Bread bhaji"]
+    },
+    "food_068": {
+      "english": "Chole Bhature",
+      "regional_names": {
+        "hindi": "छोले भटूरे",
+        "telugu": "చోలే భటూర",
+        "tamil": "சோலே பட்டூரே",
+        "kannada": "ಚೋಲೆ ಭತ್ತೂರೆ",
+        "marathi": "छोले भटूरे",
+        "gujarati": "છોલે ભટૂરા",
+        "bengali": "ছোলে ভাটুরে",
+        "malayalam": "ചോലേ ഭട്ടൂറേ"
+      },
+      "common_names": ["Chhole bhature", "Chana bhatura", "Punjabi chole"]
+    },
+    "food_101": {
+      "english": "Gulab Jamun",
+      "regional_names": {
+        "hindi": "गुलाब जामुन",
+        "telugu": "గులాబ్ జామున్",
+        "tamil": "குலாப் ஜாமுன்",
+        "kannada": "ಗುಲಾಬ್ ಜಾಮುನ್",
+        "marathi": "गुलाब जामुन",
+        "gujarati": "ગુલાબ જામુન",
+        "bengali": "গোলাব জামুন",
+        "malayalam": "ഗുലാബ് ജാമുൻ"
+      },
+      "common_names": ["Gulab jamoon", "Gulabjamun", "Milk solid sweet"]
+    },
+    "food_102": {
+      "english": "Rasgulla",
+      "regional_names": {
+        "hindi": "रसगुल्ला",
+        "telugu": "రసగుల్లా",
+        "tamil": "ரஸ்குல்லா",
+        "kannada": "ರಸಗುಲ್ಲಾ",
+        "marathi": "रसगुल्ला",
+        "gujarati": "રસગુલ્લો",
+        "bengali": "রসগোল্লা",
+        "malayalam": "രസഗുല്ല"
+      },
+      "common_names": ["Rosogolla", "Rasagola", "Rasagulla", "Chenna sweet"]
+    },
+    "food_119": {
+      "english": "Whey Protein Shake",
+      "regional_names": {
+        "hindi": "व्हे प्रोटीन",
+        "telugu": "వే ప్రోటీన్",
+        "tamil": "வே புரதம்",
+        "kannada": "ವೇ ಪ್ರೋಟೀನ್",
+        "marathi": "व्हे प्रोटीन",
+        "gujarati": "વ્હે પ્રોટિન",
+        "bengali": "ওয়ে প্রোটিন",
+        "malayalam": "വെയ് പ്രോട്ടീൻ"
+      },
+      "common_names": ["Protein shake", "Whey", "Protein powder", "Workout shake"]
+    },
+    "food_120": {
+      "english": "Oats (Cooked)",
+      "regional_names": {
+        "hindi": "ओट्स",
+        "telugu": "ఓట్స్",
+        "tamil": "ஓட்ஸ்",
+        "kannada": "ಓಟ್ಸ್",
+        "marathi": "ओट्स",
+        "gujarati": "ઓટ્સ",
+        "bengali": "ওটস",
+        "malayalam": "ഓട്സ്"
+      },
+      "common_names": ["Oatmeal", "Oats porridge", "Oats upma"]
+    },
+    "food_134": {
+      "english": "Chicken Breast (Grilled)",
+      "regional_names": {
+        "hindi": "ग्रिल्ड चिकन ब्रेस्ट",
+        "telugu": "గ్రిల్డ్ చికెన్ బ్రెస్ట్",
+        "tamil": "கிரில்ல்ட் சிக்கன்",
+        "kannada": "ಗ್ರಿಲ್ಡ್ ಚಿಕನ್",
+        "marathi": "ग्रिल्ड चिकन",
+        "gujarati": "ગ્રિલ્ડ ચિકન",
+        "bengali": "গ্রিলড চিকেন",
+        "malayalam": "ഗ്രിൽഡ് ചിക്കൻ"
+      },
+      "common_names": ["Grilled chicken", "Chicken breast", "Lean chicken", "Broiler chicken"]
+    }
+  },
+  "search_tips": [
+    "Search should match against english_name, common_names, and all regional_names",
+    "Use case-insensitive matching",
+    "Support partial matches (searching 'chap' should find 'Chapati')",
+    "Support Hindi/English transliteration (searching 'poha' should find 'पोहा')"
+  ]
+}

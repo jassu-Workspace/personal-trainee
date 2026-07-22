@@ -1,0 +1,118 @@
+{
+  "description": "Macronutrient guidelines for different fitness goals. Used to calculate personalized macro targets.",
+  "calories_per_gram": {
+    "protein": 4,
+    "carbohydrate": 4,
+    "fat": 9,
+    "fiber": "not directly caloric but important for health"
+  },
+  "goal_based_splits": {
+    "lose_fat": {
+      "name": "Fat Loss",
+      "description": "Higher protein to preserve muscle, moderate carbs for energy, moderate fat",
+      "protein_percent": 30,
+      "carbs_percent": 40,
+      "fat_percent": 30,
+      "protein_per_kg": "1.8-2.2g per kg body weight",
+      "example_2000_calories": {
+        "protein_g": 150,
+        "carbs_g": 200,
+        "fat_g": 67
+      }
+    },
+    "build_muscle": {
+      "name": "Muscle Building",
+      "description": "Higher protein for muscle synthesis, higher carbs for energy, moderate fat",
+      "protein_percent": 35,
+      "carbs_percent": 45,
+      "fat_percent": 20,
+      "protein_per_kg": "1.6-2.4g per kg body weight",
+      "example_2500_calories": {
+        "protein_g": 219,
+        "carbs_g": 281,
+        "fat_g": 56
+      }
+    },
+    "stay_healthy": {
+      "name": "Maintenance / General Health",
+      "description": "Balanced macronutrient distribution",
+      "protein_percent": 25,
+      "carbs_percent": 50,
+      "fat_percent": 25,
+      "protein_per_kg": "1.2-1.6g per kg body weight",
+      "example_2200_calories": {
+        "protein_g": 138,
+        "carbs_g": 275,
+        "fat_g": 61
+      }
+    }
+  },
+  "protein_guidelines": {
+    "description": "Protein is the most important macronutrient for fitness goals",
+    "by_activity_level": {
+      "sedentary": "0.8g per kg body weight",
+      "lightly_active": "1.0-1.2g per kg body weight",
+      "moderately_active": "1.2-1.6g per kg body weight",
+      "very_active": "1.6-2.2g per kg body weight",
+      "strength_training": "1.6-2.4g per kg body weight",
+      "endurance_training": "1.2-1.6g per kg body weight"
+    },
+    "by_goal": {
+      "lose_fat": "1.8-2.4g per kg body weight (higher end to preserve muscle in deficit)",
+      "build_muscle": "1.6-2.4g per kg body weight",
+      "stay_healthy": "1.2-1.6g per kg body weight"
+    },
+    "timing": {
+      "description": "Distribute protein evenly across meals for optimal absorption",
+      "per_meal_target": "20-40g protein per meal",
+      "meals_per_day": "3-5 meals",
+      "post_workout": "20-40g within 2 hours of training"
+    }
+  },
+  "carb_guidelines": {
+    "description": "Carbohydrates are the primary energy source for exercise",
+    "by_goal": {
+      "lose_fat": "3-5g per kg body weight",
+      "build_muscle": "4-7g per kg body weight",
+      "stay_healthy": "3-5g per kg body weight"
+    },
+    "timing": {
+      "pre_workout": "1-2 hours before: complex carbs for sustained energy",
+      "post_workout": "within 2 hours: simple carbs to replenish glycogen"
+    }
+  },
+  "fat_guidelines": {
+    "description": "Dietary fat is essential for hormone production and nutrient absorption",
+    "minimum": "0.5g per kg body weight (never go below this)",
+    "recommended": "0.8-1.2g per kg body weight",
+    "types": {
+      "saturated_fat": "<10% of total calories",
+      "unsaturated_fat": "majority of fat intake",
+      "trans_fat": "avoid completely"
+    }
+  },
+  "fiber_guidelines": {
+    "daily_target": "25-35g per day",
+    "sources": "Whole grains, vegetables, fruits, legumes",
+    "note": "Important for digestion and satiety"
+  },
+  "calculation_example": {
+    "profile": {
+      "gender": "male",
+      "weight_kg": 70,
+      "goal": "build_muscle",
+      "daily_calories": 2895
+    },
+    "calculation": [
+      "Protein: 35% of 2,895 = 1,013 kcal ÷ 4 = 253g (or 2.0g/kg × 70kg = 140g minimum)",
+      "Carbs: 45% of 2,895 = 1,303 kcal ÷ 4 = 326g",
+      "Fat: 20% of 2,895 = 579 kcal ÷ 9 = 64g"
+    ],
+    "result": {
+      "protein_g": 253,
+      "carbs_g": 326,
+      "fat_g": 64
+    }
+  },
+  "disclaimer": "These are general guidelines. Individual needs vary based on metabolism, genetics, and training intensity. Consult a healthcare professional for personalized nutrition advice."
+}

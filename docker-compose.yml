@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  api-gateway:
+    build:
+      context: .
+      dockerfile: features/api_gateway/backend/Dockerfile
+    container_name: api-gateway
+    command: ["uvicorn", "gateway:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "8000:8000"
+    depends_on:
+      - ml-backend
+      - redis
+    environment:
+      - REDIS_URL=redis://redis:6379
+
+  ml-backend:
+    build:
+      context: .
+      dockerfile: features/api_gateway/backend/Dockerfile
+    container_name: ml-backend
+    command: ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8001"]
+    ports:
+      - "8001:8001"
+    depends_on:
+      - redis
+    environment:
+      - REDIS_URL=redis://redis:6379
+      - SUPABASE_URL=${SUPABASE_URL:-https://xyz.supabase.co}
+      - SUPABASE_SERVICE_ROLE_KEY=${SUPABASE_SERVICE_ROLE_KEY:-key}
+
+  redis:
+    image: redis:alpine
+    container_name: redis-message-broker
+    ports:
+      - "6379:6379"
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: frontend-web
+    ports:
+      - "3000:80"
+    depends_on:
+      - api-gateway
