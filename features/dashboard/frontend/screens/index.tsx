@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import { StyleSheet, View, Text, TextInput, TouchableOpacity, FlatList, Animated } from 'react-native';
+import { StyleSheet, View, Text, TextInput, TouchableOpacity, FlatList, Animated, Dimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { VictoryLine, VictoryChart, VictoryTheme, VictoryAxis, VictoryScatter } from 'victory-native';
-import { useStore } from '../store';
+import { VictoryLine, VictoryChart, VictoryTheme, VictoryAxis, VictoryScatter } from './Chart';
+import { useStore } from '@/store';
 import { MaterialIcons } from '@expo/vector-icons';
 
 const colors = {
@@ -32,6 +32,7 @@ const USER_DNA = {
 
 export default function DashboardScreen() {
   const { weightLog, addWeightLog } = useStore();
+  const screenWidth = Dimensions.get('window').width;
   const [weightInput, setWeightInput] = useState('');
   
   // Gamification States
@@ -124,9 +125,14 @@ export default function DashboardScreen() {
       {/* ML Data Visualization Chart */}
       <View style={styles.chartContainer}>
         {weightLog.length > 0 ? (
-          <VictoryChart theme={VictoryTheme.material} height={220}>
-            <VictoryAxis dependentAxis style={{ tickLabels: { fill: colors.onSurfaceVariant } }} />
-            <VictoryAxis tickFormat={(t) => chartData[t - 1]?.label || ''} style={{ tickLabels: { fill: colors.onSurfaceVariant } }} />
+          <VictoryChart theme={VictoryTheme.material} height={220} width={screenWidth - 56}>
+            <VictoryAxis dependentAxis style={{ tickLabels: { fill: colors.onSurfaceVariant, fontSize: 10 } }} />
+            <VictoryAxis 
+              fixLabelOverlap={true}
+              tickCount={6}
+              tickFormat={(t) => chartData[t - 1]?.label || ''} 
+              style={{ tickLabels: { fill: colors.onSurfaceVariant, fontSize: 10 } }} 
+            />
             <VictoryLine
               data={chartData}
               style={{

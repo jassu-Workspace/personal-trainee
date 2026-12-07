@@ -5,10 +5,13 @@ from typing import List
 from supabase import create_client, Client
 from dotenv import load_dotenv
 
-# Import our dedicated individual models
-from models.weight_trend_model import WeightTrendModel
-from models.strength_curve_model import StrengthCurveModel
-from models.food_consistency_model import FoodConsistencyModel
+import sys
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '../../..')))
+
+# Import our dedicated individual models from their respective features
+from features.dashboard.ml.weight_trend_model import WeightTrendModel
+from features.workouts.ml.strength_curve_model import StrengthCurveModel
+from features.nutrition.ml.food_consistency_model import FoodConsistencyModel
 
 load_dotenv()
 supabase: Client = create_client(
